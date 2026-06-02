@@ -135,8 +135,6 @@ Contributions are welcome! If you have suggestions for improvement, model fine-t
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
-```
-
 ### 💡 Tips for Customization before you commit:
 1. **Main Script Name:** If your main Streamlit entry file is named something other than `app.py` (like `main.py` or `fetal_health_app.py`), remember to update the code block under the **"How to Run on Streamlit"** section.
 2. **Requirements file:** If you haven't generated a `requirements.txt` yet, run this command in your terminal with your environment active to automatically create it for your repository:
